@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#0d0d0d">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Fun House | Le Temple du Rap Ivoire - Abidjan</title>
+    <meta name="description" content="Fun House Abidjan - Le premier resto-lounge dédié au rap ivoire. Cocktails signature, cuisine fusion africaine, concerts live et DJ sets. Yopougon, Abidjan.">
+    <meta name="keywords" content="Fun House, Abidjan, discothèque, restaurant, lounge, rap ivoire, Yopougon, nightclub, cocktails">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cursor Custom -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-logo-container">
+                <img src="assets/logo.png" alt="Fun House" class="loader-logo">
+            </div>
+            <div class="loader-text">
+                <span>F</span><span>U</span><span>N</span>
+                <span class="space"></span>
+                <span>H</span><span>O</span><span>U</span><span>S</span><span>E</span>
+            </div>
+            <div class="loader-progress">
+                <div class="loader-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="navbar">
+        <div class="nav-wrapper">
+            <a href="#accueil" class="nav-logo">
+                <img src="assets/logo.png" alt="Fun House Logo">
+                <div class="nav-logo-text">
+                    <span class="logo-title">FUN HOUSE</span>
+                    <span class="logo-subtitle">Abidjan • Côte d'Ivoire</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#concept" class="nav-link">Le Concept</a></li>
+                    <li><a href="#carte" class="nav-link">La Carte</a></li>
+                    <li><a href="#evenements" class="nav-link">Événements</a></li>
+                    <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:+2250700115257" class="nav-phone">
+                    <i class="fas fa-phone"></i>
+                    <span>07 00 11 52 57</span>
+                </a>
+                <a href="#reservation" class="nav-cta">Réserver</a>
+            </div>
+
+            <button class="nav-toggle" aria-label="Menu mobile">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-content">
+            <div class="mobile-nav-logo">
+                <img src="assets/logo.png" alt="Fun House">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#concept">Le Concept</a></li>
+                    <li><a href="#carte">La Carte</a></li>
+                    <li><a href="#evenements">Événements</a></li>
+                    <li><a href="#galerie">Galerie</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="#reservation" class="mobile-cta">
+                <i class="fas fa-calendar-check"></i>
+                Réserver
+            </a>
+            <div class="mobile-divider"></div>
+            <div class="mobile-contact">
+                <a href="tel:+2250700115257">
+                    <i class="fas fa-phone"></i>
+                    <span>+225 07 00 11 52 57</span>
+                </a>
+                <a href="mailto:funhouseyop@gmail.com">
+                    <i class="fas fa-envelope"></i>
+                    <span>funhouseyop@gmail.com</span>
+                </a>
+            </div>
+            <div class="mobile-social">
+                <a href="https://instagram.com/funhouse_abidjan" target="_blank" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://facebook.com/funhouseabidjan" target="_blank" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://tiktok.com/@funhouse_abidjan" target="_blank" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+            </div>
+            <div class="mobile-hours">
+                <span>
+                    <i class="fas fa-clock"></i>
+                    Ouvert tous les jours : <strong>18h - 04h/05h</strong>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-bg">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1566737236500-c8ac43014a67?w=1920&q=80">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-people-partying-at-a-night-club-4344-large.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">
+                <i class="fas fa-star"></i>
+                <span>Le 1er Resto-Lounge Rap d'Abidjan</span>
+            </div>
+
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                <span class="title-top">Bienvenue au</span>
+                <span class="title-main">FUN HOUSE</span>
+                <span class="title-bottom">Temple du Rap Ivoire</span>
+            </h1>
+
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+                Vivez des nuits électriques où la musique urbaine rencontre la gastronomie africaine.
+                Cocktails signature, concerts live et ambiance incomparable.
+            </p>
+
+            <div class="hero-cta" data-aos="fade-up" data-aos-delay="300">
+                <a href="#reservation" class="btn btn-primary">
+                    <span>Réserver une table</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#concept" class="btn btn-outline">
+                    <span>Découvrir</span>
+                </a>
+            </div>
+
+            <div class="hero-info" data-aos="fade-up" data-aos-delay="400">
+                <div class="hero-info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <span class="label">Horaires</span>
+                        <span class="value">Ven - Sam : 20h - 5h</span>
+                    </div>
+                </div>
+                <div class="hero-info-divider"></div>
+                <div class="hero-info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="label">Localisation</span>
+                        <span class="value">Yopougon, Abidjan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-indicator"></div>
+        </div>
+
+        <div class="hero-social">
+            <a href="https://instagram.com/funhouse_abidjan" target="_blank" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com/funhouseabidjan" target="_blank" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://tiktok.com/@funhouse_abidjan" target="_blank" aria-label="TikTok">
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Concept Section -->
+    <section id="concept" class="concept">
+        <div class="container">
+            <div class="concept-header">
+                <span class="section-tag">Notre Histoire</span>
+                <h2 class="section-title">Le Concept <span class="accent">Fun House</span></h2>
+                <p class="section-subtitle">
+                    Bien plus qu'un simple lounge, Fun House est le premier espace à Abidjan entièrement
+                    dédié à la culture rap ivoirienne et à l'art de vivre urbain.
+                </p>
+            </div>
+
+            <div class="concept-grid">
+                <div class="concept-card" data-aos="fade-up">
+                    <div class="concept-card-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Restaurant</h3>
+                    <p>Une cuisine fusion africaine moderne, des plats signature créés par notre chef, dans une ambiance unique.</p>
+                </div>
+
+                <div class="concept-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="concept-card-icon">
+                        <i class="fas fa-cocktail"></i>
+                    </div>
+                    <h3>Bar Lounge</h3>
+                    <p>Des cocktails signature inspirés du rap game, des spiritueux premium et une carte de vins sélectionnés.</p>
+                </div>
+
+                <div class="concept-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="concept-card-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Club & Live</h3>
+                    <p>Concerts live des plus grands artistes du rap ivoire, DJ sets enflammés et showcases exclusifs.</p>
+                </div>
+
+                <div class="concept-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="concept-card-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Espace VIP</h3>
+                    <p>Des espaces privatisables pour vos événements, anniversaires et soirées corporate dans un cadre premium.</p>
+                </div>
+            </div>
+
+            <div class="concept-visual">
+                <div class="concept-image main" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=800&q=80" alt="Ambiance Fun House Bar">
+                    <div class="image-caption">
+                        <span>L'Ambiance</span>
+                    </div>
+                </div>
+                <div class="concept-image secondary" data-aos="fade-left" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&q=80" alt="Concert Live Fun House">
+                    <div class="image-caption">
+                        <span>Les Lives</span>
+                    </div>
+                </div>
+                <div class="concept-stats" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat">
+                        <span class="stat-number" data-count="500">0</span>
+                        <span class="stat-label">Places</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Artistes accueillis</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="3">0</span>
+                        <span class="stat-label">Espaces VIP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="carte" class="menu">
+        <div class="menu-bg"></div>
+        <div class="container">
+            <div class="menu-header">
+                <span class="section-tag">Saveurs & Cocktails</span>
+                <h2 class="section-title">Notre <span class="accent">Carte</span></h2>
+                <p class="section-subtitle">
+                    Une expérience gustative unique alliant saveurs africaines et créativité moderne
+                </p>
+            </div>
+
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-tab="cocktails">
+                    <i class="fas fa-cocktail"></i>
+                    <span>Cocktails</span>
+                </button>
+                <button class="menu-tab" data-tab="plats">
+                    <i class="fas fa-utensils"></i>
+                    <span>Plats</span>
+                </button>
+                <button class="menu-tab" data-tab="vins">
+                    <i class="fas fa-wine-glass-alt"></i>
+                    <span>Vins & Spirits</span>
+                </button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Cocktails Tab -->
+                <div class="menu-panel active" id="cocktails">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-aos="fade-up">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400&q=80" alt="Cocktail African Vice">
+                                <span class="menu-item-tag">Signature</span>
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>African Vice</h4>
+                                    <span class="menu-item-price">8 000 FCFA</span>
+                                </div>
+                                <p>Rhum ambré, passion, gingembre frais, citron vert, sirop de canne</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400&q=80" alt="Cocktail Yopougon Sunset">
+                                <span class="menu-item-tag">Best-seller</span>
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Yopougon Sunset</h4>
+                                    <span class="menu-item-price">7 500 FCFA</span>
+                                </div>
+                                <p>Vodka premium, mangue, basilic, tonic, zeste d'orange</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=400&q=80" alt="Cocktail Zouglou Sour">
+                                <span class="menu-item-tag">Nouveau</span>
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Zouglou Sour</h4>
+                                    <span class="menu-item-price">7 000 FCFA</span>
+                                </div>
+                                <p>Whisky, bissap, citron, blanc d'œuf, angostura</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1609345265499-2133bbeb6ce5?w=400&q=80" alt="Cocktail Coupé Décalé">
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Coupé Décalé</h4>
+                                    <span class="menu-item-price">9 000 FCFA</span>
+                                </div>
+                                <p>Champagne, liqueur de litchi, jus de pêche, perles de yuzu</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="400">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80" alt="Mocktail Virgin Ivoire">
+                                <span class="menu-item-tag">Sans alcool</span>
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Virgin Ivoire</h4>
+                                    <span class="menu-item-price">4 500 FCFA</span>
+                                </div>
+                                <p>Gingembre, ananas, menthe fraîche, eau de coco, citron vert</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-aos="fade-up" data-aos-delay="500">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1587223962930-cb7f31384c19?w=400&q=80" alt="Cocktail Trap House">
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Trap House</h4>
+                                    <span class="menu-item-price">8 500 FCFA</span>
+                                </div>
+                                <p>Gin, concombre, elderflower, tonic premium, poivre de Penja</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plats Tab -->
+                <div class="menu-panel" id="plats">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80" alt="Brochettes Suya">
+                                <span class="menu-item-tag">Chef's Choice</span>
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Brochettes Suya</h4>
+                                    <span class="menu-item-price">12 000 FCFA</span>
+                                </div>
+                                <p>Bœuf mariné aux épices suya, sauce arachide, plantain grillé</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=400&q=80" alt="Poulet Braisé VIP">
+                                <span class="menu-item-tag">Best-seller</span>
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Poulet Braisé VIP</h4>
+                                    <span class="menu-item-price">15 000 FCFA</span>
+                                </div>
+                                <p>Poulet fermier braisé, attiéké premium, sauce tomate maison</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80" alt="Thiof Grillé">
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Thiof Grillé</h4>
+                                    <span class="menu-item-price">18 000 FCFA</span>
+                                </div>
+                                <p>Poisson noble grillé, riz parfumé, légumes de saison</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400&q=80" alt="Burger Afro">
+                                <span class="menu-item-tag">Nouveau</span>
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Burger Afro-Fusion</h4>
+                                    <span class="menu-item-price">10 000 FCFA</span>
+                                </div>
+                                <p>Bœuf wagyu, sauce yassa, oignons caramélisés, frites alloco</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vins Tab -->
+                <div class="menu-panel" id="vins">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400&q=80" alt="Champagne">
+                                <span class="menu-item-tag">Premium</span>
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Moët & Chandon</h4>
+                                    <span class="menu-item-price">95 000 FCFA</span>
+                                </div>
+                                <p>Champagne Brut Impérial, 75cl</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?w=400&q=80" alt="Whisky">
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Hennessy VS</h4>
+                                    <span class="menu-item-price">75 000 FCFA</span>
+                                </div>
+                                <p>Cognac, bouteille 70cl</p>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <div class="menu-item-image">
+                                <img src="https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?w=400&q=80" alt="Vin Rouge">
+                            </div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h4>Château Margaux</h4>
+                                    <span class="menu-item-price">120 000 FCFA</span>
+                                </div>
+                                <p>Grand Cru Classé, Bordeaux 2018</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-cta">
+                <a href="#reservation" class="btn btn-primary">
+                    <span>Réserver pour dîner</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="evenements" class="events">
+        <div class="container">
+            <div class="events-header">
+                <span class="section-tag">Programmation</span>
+                <h2 class="section-title">Nos <span class="accent">Événements</span></h2>
+                <p class="section-subtitle">
+                    Chaque semaine, découvrez une programmation exclusive avec les plus grands noms du rap ivoire
+                </p>
+            </div>
+
+            <div class="events-featured" data-aos="fade-up">
+                <div class="event-featured-image">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=1200&q=80" alt="Concert Rap Ivoire">
+                    <div class="event-featured-overlay"></div>
+                </div>
+                <div class="event-featured-content">
+                    <span class="event-date">
+                        <span class="day">14</span>
+                        <span class="month">DÉC</span>
+                    </span>
+                    <div class="event-featured-info">
+                        <span class="event-tag">Concert Exclusif</span>
+                        <h3>Nuit du Rap Ivoire</h3>
+                        <p>Une soirée exceptionnelle réunissant les plus grandes voix du rap ivoirien. Line-up surprise, DJ sets et ambiance de feu garantie.</p>
+                        <div class="event-meta">
+                            <span><i class="fas fa-clock"></i> 22h00 - 5h00</span>
+                            <span><i class="fas fa-ticket-alt"></i> 10 000 FCFA</span>
+                        </div>
+                        <a href="#reservation" class="btn btn-primary btn-sm">
+                            <span>Réserver</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="events-grid">
+                <div class="event-card" data-aos="fade-up">
+                    <div class="event-card-image">
+                        <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600&q=80" alt="Ladies Night">
+                        <span class="event-card-date">
+                            <span class="day">Chaque</span>
+                            <span class="weekday">Vendredi</span>
+                        </span>
+                    </div>
+                    <div class="event-card-content">
+                        <span class="event-tag">Hebdomadaire</span>
+                        <h4>Ladies Night</h4>
+                        <p>Entrée gratuite et première consommation offerte pour les femmes jusqu'à minuit.</p>
+                        <span class="event-time"><i class="fas fa-clock"></i> 20h - 3h</span>
+                    </div>
+                </div>
+
+                <div class="event-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="event-card-image">
+                        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&q=80" alt="Open Mic">
+                        <span class="event-card-date">
+                            <span class="day">1er</span>
+                            <span class="weekday">Samedi/mois</span>
+                        </span>
+                    </div>
+                    <div class="event-card-content">
+                        <span class="event-tag">Mensuel</span>
+                        <h4>Open Mic Night</h4>
+                        <p>Scène ouverte pour les nouveaux talents du rap. Inscriptions sur place dès 20h.</p>
+                        <span class="event-time"><i class="fas fa-clock"></i> 21h - 2h</span>
+                    </div>
+                </div>
+
+                <div class="event-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="event-card-image">
+                        <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=80" alt="DJ Night">
+                        <span class="event-card-date">
+                            <span class="day">Chaque</span>
+                            <span class="weekday">Samedi</span>
+                        </span>
+                    </div>
+                    <div class="event-card-content">
+                        <span class="event-tag">Hebdomadaire</span>
+                        <h4>Afrobeats & Trap</h4>
+                        <p>Les meilleurs DJ de la scène abidjanaise pour des sets enflammés toute la nuit.</p>
+                        <span class="event-time"><i class="fas fa-clock"></i> 23h - 5h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galerie" class="gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <span class="section-tag">Immersion</span>
+                <h2 class="section-title">Notre <span class="accent">Galerie</span></h2>
+                <p class="section-subtitle">
+                    Plongez dans l'univers Fun House à travers nos plus beaux moments
+                </p>
+            </div>
+
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="ambiance">Ambiance</button>
+                <button class="filter-btn" data-filter="concerts">Concerts</button>
+                <button class="filter-btn" data-filter="food">Food & Drinks</button>
+                <button class="filter-btn" data-filter="vip">VIP</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item large" data-category="ambiance" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1566737236500-c8ac43014a67?w=800&q=80" alt="Ambiance Fun House">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Salle principale</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="concerts" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80" alt="Concert Live">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Concert live</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food" data-aos="fade-up" data-aos-delay="150">
+                    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=80" alt="Cocktails">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Cocktails signature</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=600&q=80" alt="Bar">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Le bar</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="vip" data-aos="fade-up" data-aos-delay="250">
+                    <img src="https://images.unsplash.com/photo-1545128485-c400e7702796?w=600&q=80" alt="Espace VIP">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Lounge VIP</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item wide" data-category="concerts" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1000&q=80" alt="DJ Set">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>DJ en action</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="food" data-aos="fade-up" data-aos-delay="350">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Plats">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Nos plats</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="ambiance" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&q=80" alt="Dancefloor">
+                    <div class="gallery-item-overlay">
+                        <i class="fas fa-expand"></i>
+                        <span>Dancefloor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Reservation Section -->
+    <section id="contact" class="contact">
+        <div class="contact-bg"></div>
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info-side">
+                    <span class="section-tag">Nous trouver</span>
+                    <h2 class="section-title">Contactez-<span class="accent">nous</span></h2>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Adresse</h4>
+                                <p>Quartier Yopougon Maroc<br>Abidjan, Côte d'Ivoire</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Téléphone</h4>
+                                <p><a href="tel:+2250700115257">+225 07 00 11 52 57</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p><a href="mailto:funhouseyop@gmail.com">funhouseyop@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horaires</h4>
+                                <p>Vendredi - Samedi : 20h00 - 05h00<br>Événements spéciaux : sur annonce</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>Suivez-nous</h4>
+                        <div class="social-links">
+                            <a href="https://instagram.com/funhouse_abidjan" target="_blank" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://facebook.com/funhouseabidjan" target="_blank" class="social-link">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://tiktok.com/@funhouse_abidjan" target="_blank" class="social-link">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                            <a href="https://twitter.com/funhouse_abj" target="_blank" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="https://youtube.com/@funhouseabidjan" target="_blank" class="social-link">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.5252!2d-4.0814891!3d5.3484185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1ea5311959121%3A0x3fe70ddce19221a6!2sYopougon%2C%20Abidjan!5e0!3m2!1sfr!2sci!4v1701234567890!5m2!1sfr!2sci"
+                            width="100%"
+                            height="200"
+                            style="border:0; border-radius: 12px;"
+                            allowfullscreen=""
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div id="reservation" class="reservation-side">
+                    <div class="reservation-card">
+                        <div class="reservation-header">
+                            <i class="fas fa-calendar-check"></i>
+                            <h3>Réservation</h3>
+                            <p>Réservez votre table pour une soirée inoubliable</p>
+                        </div>
+
+                        <form id="reservationForm" class="reservation-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nom">Nom complet</label>
+                                    <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telephone">Téléphone</label>
+                                    <input type="tel" id="telephone" name="telephone" placeholder="+225 XX XX XX XX" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">Date</label>
+                                    <input type="date" id="date" name="date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="heure">Heure</label>
+                                    <select id="heure" name="heure" required>
+                                        <option value="">Choisir</option>
+                                        <option value="20:00">20h00</option>
+                                        <option value="20:30">20h30</option>
+                                        <option value="21:00">21h00</option>
+                                        <option value="21:30">21h30</option>
+                                        <option value="22:00">22h00</option>
+                                        <option value="22:30">22h30</option>
+                                        <option value="23:00">23h00</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="personnes">Personnes</label>
+                                    <select id="personnes" name="personnes" required>
+                                        <option value="">Nombre</option>
+                                        <option value="2">2 personnes</option>
+                                        <option value="3">3 personnes</option>
+                                        <option value="4">4 personnes</option>
+                                        <option value="5">5 personnes</option>
+                                        <option value="6">6 personnes</option>
+                                        <option value="8">8 personnes</option>
+                                        <option value="10">10+ personnes</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="type">Type</label>
+                                    <select id="type" name="type" required>
+                                        <option value="">Choisir</option>
+                                        <option value="table">Table standard</option>
+                                        <option value="vip">Espace VIP</option>
+                                        <option value="anniversaire">Anniversaire</option>
+                                        <option value="corporate">Corporate</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message (optionnel)</label>
+                                <textarea id="message" name="message" rows="3" placeholder="Demandes spéciales, allergies alimentaires..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <span>Confirmer la réservation</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <p class="reservation-note">
+                            <i class="fas fa-info-circle"></i>
+                            Une confirmation vous sera envoyée par SMS et email
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#accueil" class="footer-logo">
+                        <img src="assets/logo.png" alt="Fun House Logo">
+                        <div class="footer-logo-text">
+                            <span class="brand-name">FUN HOUSE</span>
+                            <span class="brand-tagline">Temple du Rap Ivoire</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">
+                        Le premier resto-lounge d'Abidjan entièrement dédié à la culture rap ivoirienne.
+                        Une expérience unique mêlant gastronomie, cocktails signature et musique live.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#concept">Le Concept</a></li>
+                        <li><a href="#carte">La Carte</a></li>
+                        <li><a href="#evenements">Événements</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Horaires</h4>
+                    <ul class="hours-list">
+                        <li>
+                            <span>Lundi</span>
+                            <span>18h - 04h</span>
+                        </li>
+                        <li>
+                            <span>Mardi</span>
+                            <span>18h - 04h</span>
+                        </li>
+                        <li>
+                            <span>Mercredi</span>
+                            <span>18h - 04h</span>
+                        </li>
+                        <li>
+                            <span>Jeudi</span>
+                            <span>18h - 04h</span>
+                        </li>
+                        <li>
+                            <span>Vendredi</span>
+                            <span>18h - 05h</span>
+                        </li>
+                        <li>
+                            <span>Samedi</span>
+                            <span>18h - 05h</span>
+                        </li>
+                        <li>
+                            <span>Dimanche</span>
+                            <span>18h - 04h</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Recevez nos actualités et offres exclusives</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/funhouse_abidjan" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/funhouseabidjan" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://tiktok.com/@funhouse_abidjan" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://twitter.com/funhouse_abj" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://youtube.com/@funhouseabidjan" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">© 2025 Fun House Abidjan. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close"><i class="fas fa-times"></i></button>
+        <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="">
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
